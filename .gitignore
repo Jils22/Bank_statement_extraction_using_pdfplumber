@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Installer / build
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Output data (generated)
+output/
+*.csv
+*.json
+
+# Environment
+.env
